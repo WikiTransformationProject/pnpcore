@@ -73,6 +73,10 @@
 		<PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.12" />
 		<PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.23.0" />
 		<!-- ^=================================================================== -->
+		<!-- v============= HEU/LLM: Use the package that fixes CVE-2026-128145. ========== -->
+		<!-- written by LLM, 2026-12-11 -->
+		<PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+		<!-- ^=================================================================== -->
 	</ItemGroup>
 
 	<ItemGroup Condition=" '$(TargetFramework)' == 'net9.0' ">
